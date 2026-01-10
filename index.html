@@ -3,96 +3,1027 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rohan Nath - Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Rohan Nath | Software Engineer | SAP Security & GRC Specialist</title>
+    <meta name="description" content="Software Engineer specializing in SAP Security, GRC, and Audit tooling with expertise in cloud infrastructure and security automation.">
+    <meta name="keywords" content="SAP Security, GRC, Software Engineer, Audit, Cloud Infrastructure, Access Control">
+    <meta property="og:title" content="Rohan Nath | Software Engineer">
+    <meta property="og:description" content="Software Engineer | SAP Security & GRC Specialist">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --primary: #7c3aed;
+            --primary-light: #a78bfa;
+            --primary-dark: #5b21b6;
+            --accent: #06b6d4;
+            --bg-dark: #0f0a1a;
+            --bg-card: #1a1425;
+            --bg-card-hover: #251d35;
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --gradient-1: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%);
+            --gradient-2: linear-gradient(135deg, #1a1425 0%, #2d1f42 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
         }
-        header {
-            background: #333;
-            color: #fff;
-            padding: 20px;
-            text-align: center;
+
+        /* Background Effects */
+        .bg-gradient {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
         }
-        nav ul {
+
+        .bg-gradient::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 20% 20%, rgba(124, 58, 237, 0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(6, 182, 212, 0.1) 0%, transparent 50%);
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(-5%, -5%) rotate(5deg); }
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1rem 2rem;
+            background: rgba(15, 10, 26, 0.8);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(124, 58, 237, 0.2);
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
             list-style: none;
-            padding: 0;
-            text-align: center;
-            background: #444;
-            margin: 0;
         }
-        nav ul li {
-            display: inline;
-            padding: 15px;
-        }
-        nav ul li a {
-            color: #fff;
+
+        .nav-links a {
+            color: var(--text-secondary);
             text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            font-size: 0.9rem;
         }
+
+        .nav-links a:hover {
+            color: var(--primary-light);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        .nav-toggle span {
+            width: 25px;
+            height: 2px;
+            background: var(--text-primary);
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8rem 2rem 4rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .hero h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .subtitle {
+            font-size: clamp(1.1rem, 3vw, 1.5rem);
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .hero-links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+
+        .hero-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: var(--bg-card);
+            color: var(--text-primary);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(124, 58, 237, 0.3);
+        }
+
+        .hero-links a:hover {
+            background: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(124, 58, 237, 0.3);
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 4rem;
+            justify-content: center;
+            margin-top: 3rem;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Sections */
         section {
-            padding: 20px;
-            max-width: 800px;
-            margin: auto;
-            background: #fff;
-            margin-bottom: 20px;
-            border-radius: 5px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
         }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 1rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-header p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Cards */
+        .card {
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            background: var(--bg-card-hover);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Experience Section */
+        .experience-grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .role-card {
+            padding: 2.5rem;
+        }
+
+        .role-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .role-title h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .role-title .company {
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .role-period {
+            background: var(--primary);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .role-points {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .role-point {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+
+        .role-point-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 1.2rem;
+        }
+
+        .role-point h4 {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+            color: var(--text-primary);
+        }
+
+        .role-point p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-card {
+            padding: 1.5rem;
+        }
+
+        .skill-card h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background: rgba(124, 58, 237, 0.2);
+            color: var(--text-secondary);
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            padding: 2rem;
+        }
+
+        .project-card h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .project-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .project-highlight {
+            display: inline-block;
+            background: rgba(6, 182, 212, 0.2);
+            color: var(--accent);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+        }
+
+        /* Education & Achievements */
+        .two-column {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+        }
+
+        .edu-card, .achievement-card {
+            padding: 2rem;
+        }
+
+        .edu-card h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .edu-card .field {
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .edu-card .institution {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .achievement-list {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .achievement-item h4 {
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .achievement-item p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Vision Section */
+        .vision-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .vision-card {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .vision-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-1);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+        }
+
+        .vision-card h3 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .vision-card p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            text-align: center;
+            padding-bottom: 8rem;
+        }
+
+        .contact-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: var(--bg-card);
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            text-decoration: none;
+            color: var(--text-secondary);
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .contact-icon {
+            font-size: 1.2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: var(--gradient-1);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(124, 58, 237, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+        }
+
+        /* Footer */
         footer {
             text-align: center;
-            padding: 20px;
-            background: #333;
-            color: white;
+            padding: 2rem;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(124, 58, 237, 0.2);
+        }
+
+        footer a {
+            color: var(--primary-light);
+            text-decoration: none;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: rgba(15, 10, 26, 0.98);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1.5rem;
+                transform: translateX(-100%);
+                transition: transform 0.3s ease;
+            }
+
+            .nav-links.active {
+                transform: translateX(0);
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+
+            .hero-stats {
+                gap: 2rem;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .role-header {
+                flex-direction: column;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Rohan Nath</h1>
-        <p>Software Engineer | GRC Specialist | SAP Hybris Expert</p>
-    </header>
-    
+    <div class="bg-gradient"></div>
+
+    <!-- Navigation -->
     <nav>
-        <ul>
+        <div class="logo">RN</div>
+        <ul class="nav-links" id="navLinks">
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
+        <div class="nav-toggle" onclick="toggleNav()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
     </nav>
-    
-    <section id="about">
-        <h2>About Me</h2>
-        <p>I am a Software Engineer with expertise in Governance, Risk, and Compliance (GRC), SAP Hybris, SQL Server Analysis Services, and application infrastructure. Passionate about building scalable solutions and enhancing business processes.</p>
+
+    <!-- Hero Section -->
+    <section class="hero" id="about">
+        <div class="hero-content">
+            <h1>Rohan Nath</h1>
+            <p class="subtitle">Software Engineer | SAP Security & GRC Specialist</p>
+            <div class="hero-links">
+                <a href="https://github.com/rohannath1" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/rohan-nath-3064b017a" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    LinkedIn
+                </a>
+                <a href="mailto:rohan.nath@icloud.com">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/></svg>
+                    Email
+                </a>
+                <a href="tel:+971504853508">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 22.621l-3.521-6.795c-.008.004-1.974.97-2.064 1.011-2.24 1.086-6.799-7.82-4.609-8.994l2.083-1.026-3.493-6.817-2.106 1.039c-7.202 3.755 4.233 25.982 11.6 22.615.121-.055 2.102-1.029 2.11-1.033z"/></svg>
+                    +971-50-485-3508
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">2+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Client Projects</div>
+                </div>
+            </div>
+        </div>
     </section>
-    
+
+    <!-- Professional Summary -->
+    <section>
+        <div class="section-header fade-in">
+            <h2>Professional Summary</h2>
+            <p>Delivering Excellence in SAP Security & Compliance</p>
+        </div>
+        <div class="card fade-in" style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <p style="font-size: 1.1rem; color: var(--text-secondary); line-height: 1.8;">
+                Software Engineer specializing in <strong style="color: var(--accent);">SAP Security, GRC, and Audit tooling</strong>, 
+                with hands-on expertise in cloud infrastructure, application back-end development, and security automation. 
+                Proven track record in client-facing roles, delivering audit solutions onsite and offshore, managing access 
+                control audits, and building scalable systems for IAM and compliance monitoring.
+            </p>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
     <section id="experience">
-        <h2>Experience</h2>
-        <p>Over 15 months of experience in IT, handling database administration, SAP GRC projects, and infrastructure management.</p>
+        <div class="section-header fade-in">
+            <h2>Experience</h2>
+        </div>
+        <div class="experience-grid">
+            <!-- Current Role -->
+            <div class="card role-card fade-in">
+                <div class="role-header">
+                    <div class="role-title">
+                        <h3>Software Development Engineer II</h3>
+                        <p class="company">TRPGLOBAL</p>
+                    </div>
+                    <span class="role-period">January 2025 – Present</span>
+                </div>
+                <div class="role-points">
+                    <div class="role-point">
+                        <div class="role-point-icon">👤</div>
+                        <div>
+                            <h4>Client Leadership</h4>
+                            <p>Primary client-facing representative, leading project kick-offs and building trusted relationships at client premises.</p>
+                        </div>
+                    </div>
+                    <div class="role-point">
+                        <div class="role-point-icon">🚀</div>
+                        <div>
+                            <h4>Solution Deployment</h4>
+                            <p>Successfully deployed audit solutions and executed go-lives across multiple applications in scope.</p>
+                        </div>
+                    </div>
+                    <div class="role-point">
+                        <div class="role-point-icon">🔐</div>
+                        <div>
+                            <h4>Access Control Audits</h4>
+                            <p>Conducted end-to-end access control audits single-handedly at client premises with precision.</p>
+                        </div>
+                    </div>
+                    <div class="role-point">
+                        <div class="role-point-icon">🎤</div>
+                        <div>
+                            <h4>Conference Representation</h4>
+                            <p>Represented the organization at an Audit Conference, showcasing innovative solutions to industry professionals.</p>
+                        </div>
+                    </div>
+                    <div class="role-point">
+                        <div class="role-point-icon">👥</div>
+                        <div>
+                            <h4>Team Coordination</h4>
+                            <p>Coordinated with and provided oversight to the offshore team, ensuring smooth collaboration and project delivery excellence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Previous Role -->
+            <div class="card role-card fade-in">
+                <div class="role-header">
+                    <div class="role-title">
+                        <h3>Software Development Engineer I</h3>
+                        <p class="company">TRPGLOBAL</p>
+                    </div>
+                    <span class="role-period">March 2023 – December 2024</span>
+                </div>
+                <div class="role-points">
+                    <div class="role-point">
+                        <div class="role-point-icon">🔗</div>
+                        <div>
+                            <h4>SAP Hybris Integration</h4>
+                            <p>Designed a data transfer utility for SAP Hybris, enabling secure integration of user and group data with IAM tools.</p>
+                        </div>
+                    </div>
+                    <div class="role-point">
+                        <div class="role-point-icon">📊</div>
+                        <div>
+                            <h4>SSAS OLAP Architecture</h4>
+                            <p>Architected an SSAS OLAP solution to handle large datasets for audit dashboards, including automated deployment and cube refreshment.</p>
+                        </div>
+                    </div>
+                    <div class="role-point">
+                        <div class="role-point-icon">☁️</div>
+                        <div>
+                            <h4>Cloud Infrastructure</h4>
+                            <p>Built and maintained AWS infrastructure (EC2, S3), with focus on cost optimization and performance.</p>
+                        </div>
+                    </div>
+                    <div class="role-point">
+                        <div class="role-point-icon">🖥️</div>
+                        <div>
+                            <h4>VMware Administration</h4>
+                            <p>Administered VMware vSphere, creating and managing virtual machines for on-premises servers.</p>
+                        </div>
+                    </div>
+                    <div class="role-point">
+                        <div class="role-point-icon">⚙️</div>
+                        <div>
+                            <h4>Back-end Development</h4>
+                            <p>Contributed to back-end development of in-house product in NestJS, applying microservices and monorepo architecture.</p>
+                        </div>
+                    </div>
+                    <div class="role-point">
+                        <div class="role-point-icon">🛡️</div>
+                        <div>
+                            <h4>Network Security</h4>
+                            <p>Executed first-line administration of Fortigate firewalls, including VPN handling and security protocols.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
-    
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="section-header fade-in">
+            <h2>Technical Expertise</h2>
+            <p>Core Skills & Technologies</p>
+        </div>
+        <div class="skills-grid">
+            <div class="card skill-card fade-in">
+                <h3>SAP / GRC</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Access Control Audits</span>
+                    <span class="skill-tag">SAP Security (ECC & Fiori)</span>
+                    <span class="skill-tag">SoD Analysis</span>
+                    <span class="skill-tag">IAM Integrations</span>
+                </div>
+            </div>
+            <div class="card skill-card fade-in">
+                <h3>Cloud / Infrastructure</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">AWS (EC2, S3)</span>
+                    <span class="skill-tag">Cost Management</span>
+                    <span class="skill-tag">VMware vSphere</span>
+                    <span class="skill-tag">Fortigate Firewall</span>
+                    <span class="skill-tag">VPN Admin</span>
+                </div>
+            </div>
+            <div class="card skill-card fade-in">
+                <h3>Back-end Development</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">NestJS</span>
+                    <span class="skill-tag">Microservices</span>
+                    <span class="skill-tag">Monorepo</span>
+                </div>
+            </div>
+            <div class="card skill-card fade-in">
+                <h3>Data / BI</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">SQL</span>
+                    <span class="skill-tag">SSAS OLAP</span>
+                    <span class="skill-tag">Data Modeling</span>
+                    <span class="skill-tag">Dashboard Enablement</span>
+                </div>
+            </div>
+            <div class="card skill-card fade-in">
+                <h3>Collaboration / Tools</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Git Strategies</span>
+                    <span class="skill-tag">Automated Deployments</span>
+                    <span class="skill-tag">PM2 Process Manager</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
     <section id="projects">
-        <h2>Projects</h2>
-        <ul>
-            <li><strong>Segregation of Duties Analysis:</strong> Implemented analysis solutions integrating SSAS and SAP Fiori.</li>
-            <li><strong>GRC Compliance Tool:</strong> Developing an ISMS-based product for internal audits and ISO standard management.</li>
-            <li><strong>Node.js Infrastructure:</strong> Managing iRM application using PM2 and automated workflows with Power Automate.</li>
-        </ul>
+        <div class="section-header fade-in">
+            <h2>Innovation</h2>
+            <p>Key Projects & Proof of Concepts</p>
+        </div>
+        <div class="projects-grid">
+            <div class="card project-card fade-in">
+                <h3>Data Transfer Utility for IAM Integration</h3>
+                <p>Designed and implemented a utility to securely extract and transfer user and user group information from SAP Hybris to an existing IAM solution. Developed automated processes to ensure data consistency and minimize manual intervention, enabling seamless access control management for clients.</p>
+            </div>
+            <div class="card project-card fade-in">
+                <h3>Oracle EBS Customized Solution</h3>
+                <p>Designed a customized utility to extract sensitive data from Oracle EBS, incorporating <span class="project-highlight">runtime encryption for data at rest</span> to ensure security and compliance. Streamlined data integration with external IAM tools, reducing manual effort and strengthening data protection.</p>
+            </div>
+            <div class="card project-card fade-in">
+                <h3>Cross-ERP Access Risk Analysis PoC</h3>
+                <p>Conducted a proof-of-concept for a large enterprise customer to identify and assess segregation of duties (SoD) and access risks across multiple ERP systems. Developed a methodology for cross-ERP risk analysis and provided insights for proactive mitigation strategies.</p>
+            </div>
+        </div>
     </section>
-    
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: <a href="mailto:nathrohan.contact@gmail.com">rohannath@example.com</a></p>
-        <!-- <p>Website: <a href="https://rohannath1.github.io/#projects" target="_blank">My Portfolio</a></p> -->
+
+    <!-- Education & Achievements -->
+    <section>
+        <div class="two-column">
+            <!-- Education -->
+            <div class="fade-in">
+                <h2 style="font-family: 'Space Grotesk', sans-serif; margin-bottom: 1.5rem; color: var(--accent);">Education</h2>
+                <div class="card edu-card">
+                    <h3>Bachelor of Technology (B.Tech)</h3>
+                    <p class="field">Electrical Engineering</p>
+                    <p class="institution">Maulana Abul Kalam Azad University of Technology, Kolkata, India</p>
+                    <p class="institution">Graduated: 2022</p>
+                </div>
+            </div>
+
+            <!-- Achievements -->
+            <div class="fade-in">
+                <h2 style="font-family: 'Space Grotesk', sans-serif; margin-bottom: 1.5rem; color: var(--accent);">Achievements</h2>
+                <div class="card achievement-card">
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <h4>🏆 Technical Sales Leadership</h4>
+                            <p>Part of Technical Sales for a GCC Oil & Gas major, guiding the client in procuring Access Risk Analysis tools, application monitoring, and access provisioning solutions.</p>
+                        </div>
+                        <div class="achievement-item">
+                            <h4>🚀 Brand Launch</h4>
+                            <p>Helped launch Clearrisk.ai, focused on ISMS and internal audit management with a low learning curve for business users.</p>
+                        </div>
+                        <div class="achievement-item">
+                            <h4>💰 Infrastructure Optimization</h4>
+                            <p>Successfully set up a full-fledged on-premises server infrastructure, significantly reducing AWS operational costs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
-    
+
+    <!-- Career Vision -->
+    <section>
+        <div class="section-header fade-in">
+            <h2>Career Vision & Aspirations</h2>
+            <p>Strong interest in shaping career in <strong style="color: var(--accent);">Governance, Risk and Compliance (GRC)</strong> and Security Automation. Committed to driving innovation in enterprise security and building solutions that protect organizations while enabling business growth.</p>
+        </div>
+        <div class="vision-grid">
+            <div class="card vision-card fade-in">
+                <div class="vision-icon">🏛️</div>
+                <h3>GRC Expertise</h3>
+                <p>Deepening knowledge in governance frameworks and compliance standards</p>
+            </div>
+            <div class="card vision-card fade-in">
+                <div class="vision-icon">🤖</div>
+                <h3>Security Automation</h3>
+                <p>Building scalable solutions for automated security monitoring</p>
+            </div>
+            <div class="card vision-card fade-in">
+                <div class="vision-icon">📚</div>
+                <h3>Continuous Learning</h3>
+                <p>Staying current with emerging technologies and best practices</p>
+            </div>
+            <div class="card vision-card fade-in">
+                <div class="vision-icon">👔</div>
+                <h3>Leadership Development</h3>
+                <p>Growing capabilities in technical leadership and client engagement</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-header fade-in">
+            <h2>Let's Connect</h2>
+            <p>Open to opportunities in SAP Security, GRC, and Security Automation. Let's discuss how I can contribute to your organization's success.</p>
+        </div>
+        <div class="contact-grid fade-in">
+            <a href="mailto:rohan.nath@icloud.com" class="contact-item">
+                <span class="contact-icon">📧</span>
+                rohan.nath@icloud.com
+            </a>
+            <a href="tel:+971504853508" class="contact-item">
+                <span class="contact-icon">📱</span>
+                +971-50-485-3508
+            </a>
+            <a href="https://www.linkedin.com/in/rohan-nath-3064b017a" target="_blank" class="contact-item">
+                <span class="contact-icon">💼</span>
+                LinkedIn
+            </a>
+            <a href="https://github.com/rohannath1" target="_blank" class="contact-item">
+                <span class="contact-icon">💻</span>
+                GitHub
+            </a>
+        </div>
+        <div class="cta-buttons fade-in">
+            <a href="mailto:rohan.nath@icloud.com" class="btn btn-primary">Get in Touch</a>
+            <a href="https://www.linkedin.com/in/rohan-nath-3064b017a" target="_blank" class="btn btn-secondary">View LinkedIn Profile</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer>
-        <p>&copy; 2025 Rohan Nath. All rights reserved.</p>
+        <p>© 2025 Rohan Nath. Built with passion.</p>
     </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        function toggleNav() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Close mobile nav when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
 </body>
 </html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoD conflict checker | Rohan Nath</title>
+<meta name="description" content="Pick two ERP activities and see whether they create a segregation-of-duties conflict, and the control that covers it.">
+<meta property="og:title" content="SoD conflict checker | Rohan Nath">
+<meta property="og:description" content="Pick two ERP activities and see whether they create a segregation-of-duties conflict, and the control that covers it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rohannath1.github.io/sod-checker.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="brand">Rohan Nath</a>
+    <ul class="nav-links">
+      <li><a href="index.html#work">Work</a></li>
+      <li class="m-hide"><a href="index.html#ai">AI</a></li>
+      <li><a href="sod-checker.html">Lab</a></li>
+      <li class="m-hide"><a href="index.html#experience">Experience</a></li>
+      <li class="m-hide"><a href="index.html#contact">Contact</a></li>
+      <li><a class="ext" href="https://www.linkedin.com/in/rohan-nath-3064b017a" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top" class="wrap">
+  <p class="crumbs"><a href="index.html">Home</a> / Lab</p>
+  <header class="p-hero">
+    <span class="label">Lab · Interactive</span>
+    <h1>SoD conflict checker</h1>
+    <p class="p-one">Pick two activities. See the risk, and the control that covers it.</p>
+  </header>
+  <section id="try" class="p-sec">
+    <div class="card sodc">
+      <div class="sodc-pick">
+        <p class="sodc-help" id="sodHelp">Pick two activities one person might hold in an ERP.</p>
+        <div class="acts" role="group" aria-label="ERP activities, pick two">
+          <button class="act" type="button" data-a="vendor">Create or change vendor<span>XK01 · XK02</span></button>
+          <button class="act" type="button" data-a="bank">Change vendor bank details<span>XK02 · FK02</span></button>
+          <button class="act" type="button" data-a="po">Create purchase order<span>ME21N</span></button>
+          <button class="act" type="button" data-a="gr">Post goods receipt<span>MIGO</span></button>
+          <button class="act" type="button" data-a="invoice">Post vendor invoice<span>MIRO · FB60</span></button>
+          <button class="act" type="button" data-a="pay">Run vendor payments<span>F110</span></button>
+          <button class="act" type="button" data-a="customer">Create or change customer<span>XD01 · XD02</span></button>
+          <button class="act" type="button" data-a="credit">Post customer credit memo<span>FB75 · VA01</span></button>
+          <button class="act" type="button" data-a="hr">Change employee pay data<span>PA30</span></button>
+          <button class="act" type="button" data-a="payroll">Run payroll<span>PC00_M99</span></button>
+          <button class="act" type="button" data-a="users">Maintain users and roles<span>SU01 · PFCG</span></button>
+          <button class="act" type="button" data-a="je">Post journal entries<span>FB50</span></button>
+        </div>
+      </div>
+      <div class="verdict" id="verdict" aria-live="polite">
+        <div class="verdict-empty" id="vEmpty">
+          <span class="label">Result</span>
+          <p>Your result appears here. Try <b>Create or change vendor</b> with <b>Run vendor payments</b>.</p>
+        </div>
+        <div id="vBody" hidden>
+          <div class="verdict-top"><span class="sev" id="vSev">High risk</span><span class="label" id="vPair"></span></div>
+          <h3 id="vTitle"></h3>
+          <span class="label">What could go wrong</span><p id="vWhat"></p>
+          <span class="label">Typical mitigating control</span><p id="vCtrl"></p>
+          <button class="reset" type="button" id="vReset">Start again</button>
+        </div>
+      </div>
+    </div>
+    <p class="note">Textbook SAP examples only. A real review looks at every user's full access and what they actually did.</p>
+  </section>
+  <section class="p-sec">
+    <a class="p-link card" href="projects/sod-fraud-queries.html"><span class="label">Related project</span><b>SoD fraud detection queries →</b></a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Rohan Nath</span><span>UAE · Kolkata · <a href="tel:+971504853508">+971 50 485 3508</a></span></div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

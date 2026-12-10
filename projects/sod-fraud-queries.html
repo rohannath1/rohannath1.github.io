@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoD fraud detection queries | Rohan Nath</title>
+<meta name="description" content="SQL patterns that find conflicts people actually acted on, not just could have.">
+<meta property="og:title" content="SoD fraud detection queries | Rohan Nath">
+<meta property="og:description" content="SQL patterns that find conflicts people actually acted on, not just could have.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rohannath1.github.io/projects/sod-fraud-queries.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<nav>
+  <div class="wrap">
+    <a href="../index.html" class="brand">Rohan Nath</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#work">Work</a></li>
+      <li class="m-hide"><a href="../index.html#ai">AI</a></li>
+      <li><a href="../sod-checker.html">Lab</a></li>
+      <li class="m-hide"><a href="../index.html#experience">Experience</a></li>
+      <li class="m-hide"><a href="../index.html#contact">Contact</a></li>
+      <li><a class="ext" href="https://www.linkedin.com/in/rohan-nath-3064b017a" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top" class="wrap">
+  <p class="crumbs"><a href="../index.html#work">Work</a> / SoD fraud detection queries</p>
+  <header class="p-hero">
+    <span class="label">GRC &amp; audit</span>
+    <h1>SoD fraud detection queries</h1>
+    <p class="p-one">SQL patterns that find conflicts people actually acted on, not just could have.</p>
+  </header>
+  <div class="glimpse lg" role="img" aria-label="Illustration of SoD fraud detection queries with sample data"><div class="g g-code">
+  <p><em>SELECT</em> user, doc, amount</p>
+  <p><em>FROM</em> invoices i <em>JOIN</em> payments p</p>
+  <p><em>WHERE</em> i.created_by = p.run_by</p>
+  <div class="g-foot"><span class="warn">3 hits</span><span>0.4 s</span></div>
+</div></div>
+  <p class="note">Illustration with sample data.</p>
+  <section class="p-sec p-grid">
+    <div class="card p-card"><span class="label">The problem</span><p>Rulesets show who could commit fraud. Auditors need to know who did.</p></div>
+    <div class="card p-card"><span class="label">What it does</span><ul class="ticks"><li>Invoice parked and posted by the same user</li><li>Bank details changed, then paid</li><li>Goods receipt and inspection by one person</li></ul></div>
+    <div class="card p-card"><span class="label">Built with</span><div class="chips"><span class="chip">SQL</span><span class="chip">BKPF</span><span class="chip">BSEG</span><span class="chip">CDHDR</span><span class="chip">CDPOS</span><span class="chip">REGUH</span></div></div>
+  </section>
+  <section class="p-sec"><a class="p-link card" href="../sod-checker.html"><span class="label">Interactive</span><b>Try the SoD conflict checker →</b></a></section>
+  <div class="p-nav" role="navigation" aria-label="More projects">
+    <a class="card" href="reconcile.html"><span class="label">← Previous</span><b>Reconcile</b></a>
+    <a class="card next" href="privileged-access-portal.html"><span class="label">Next →</span><b>Privileged Access Portal</b></a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Rohan Nath</span><span>UAE · Kolkata · <a href="tel:+971504853508">+971 50 485 3508</a></span></div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

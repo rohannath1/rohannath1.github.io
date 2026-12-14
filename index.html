@@ -16,15 +16,14 @@
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
-<nav>
+<nav class="site-nav" aria-label="Main">
   <div class="wrap">
     <a href="#top" class="brand">Rohan Nath</a>
     <ul class="nav-links">
       <li><a href="#work">Work</a></li>
       <li class="m-hide"><a href="#ai">AI</a></li>
-      <li><a href="sod-checker.html">Lab</a></li>
-      <li class="m-hide"><a href="#experience">Experience</a></li>
-      <li class="m-hide"><a href="#contact">Contact</a></li>
+      <li class="m-hide"><a href="experience.html">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
       <li><a class="ext" href="https://www.linkedin.com/in/rohan-nath-3064b017a" target="_blank" rel="noopener">LinkedIn ↗</a></li>
     </ul>
   </div>
@@ -32,28 +31,23 @@
 
 <main id="top" class="wrap">
 
-  <header class="hero">
+  <header class="hero2">
     <div class="hero-main">
-      <p class="kicker">GRC · Security engineering · Products &amp; tools · Infrastructure &amp; AI</p>
+      <p class="kicker">UAE · Open to GRC, security &amp; automation work</p>
       <h1>Rohan Nath</h1>
       <p class="tagline">I build the systems that keep enterprises secure, compliant and running.</p>
-      <p class="lede">I'm an Assistant Manager at TRPGLOBAL. I lead GRC engagements across the major ERPs, design products and internal tools, run infrastructure, and put self-hosted AI to work.</p>
+      <p class="lede">Assistant Manager at TRPGLOBAL.</p>
       <div class="actions">
         <a class="btn primary" href="mailto:rohan.nath@icloud.com">Email me</a>
-        <a class="btn" href="https://github.com/rohannath1" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
-          GitHub</a>
+        <a class="btn" href="#work">See my work</a>
       </div>
     </div>
-    <aside class="card glance" aria-label="At a glance">
-      <div class="glance-head label">At a glance</div>
-      <dl>
-        <div class="row"><dt>Role</dt><dd>Assistant Manager, TRPGLOBAL</dd></div>
-        <div class="row"><dt>Based</dt><dd>UAE</dd></div>
-        <div class="row"><dt>Experience</dt><dd class="mono">3+ yrs</dd></div>
-        <div class="row"><dt>Open to</dt><dd>GRC, security &amp; automation roles and projects</dd></div>
-      </dl>
-    </aside>
+    <dl class="stat-grid">
+      <div class="stat-tile"><dt>Years in GRC &amp; tech</dt><dd>3+</dd></div>
+      <div class="stat-tile"><dt>ERP platforms</dt><dd>4</dd></div>
+      <div class="stat-tile"><dt>Projects on this site</dt><dd>11</dd></div>
+      <div class="stat-tile"><dt>Client sectors</dt><dd>4</dd></div>
+    </dl>
   </header>
 
   <section id="work">
@@ -73,7 +67,7 @@
   <div class="g-doc"><i>Invoice</i><b></b><b class="bad"></b><b class="s"></b></div>
   <div class="g-foot"><span class="ok">2 matched</span><span class="warn">1 qty mismatch</span></div>
 </div></div>
-          <div class="proj-body"><div class="proj-top"><h3>Reconcile</h3><span class="area">GRC &amp; audit</span></div><p>Matches orders, receipts and invoices using OCR.</p><span class="stack">React · Tesseract.js</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>Reconcile</h3><span class="area-tag">GRC &amp; audit</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
         <a class="proj" href="projects/sod-fraud-queries.html" data-area="grc">
           <div class="glimpse" aria-hidden="true"><div class="g g-code">
@@ -82,7 +76,7 @@
   <p><em>WHERE</em> i.created_by = p.run_by</p>
   <div class="g-foot"><span class="warn">3 hits</span><span>0.4 s</span></div>
 </div></div>
-          <div class="proj-body"><div class="proj-top"><h3>SoD fraud detection queries</h3><span class="area">GRC &amp; audit</span></div><p>Finds conflicts that people actually acted on.</p><span class="stack">SQL · SAP tables</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>SoD fraud detection queries</h3><span class="area-tag">GRC &amp; audit</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
         <a class="proj" href="projects/privileged-access-portal.html" data-area="sec">
           <div class="glimpse" aria-hidden="true"><div class="g g-list">
@@ -90,14 +84,14 @@
   <div class="g-li"><span class="dot"></span>app-srv-02<small>SSH</small><u>Connect</u></div>
   <div class="g-li"><span class="dot"></span>fw-mgmt<small>HTTPS</small><u class="lock">Request</u></div>
 </div></div>
-          <div class="proj-body"><div class="proj-top"><h3>Privileged Access Portal</h3><span class="area">Security</span></div><p>Brokered privileged sessions from one portal.</p><span class="stack">Oracle APEX · Guacamole</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>Privileged Access Portal</h3><span class="area-tag">Security</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
         <a class="proj" href="projects/webaudit.html" data-area="sec">
           <div class="glimpse" aria-hidden="true"><div class="g g-score">
   <div class="ring" style="--p:82"><span>82</span></div>
   <div class="bars"><p>Security<b style="width:78%"></b></p><p>SEO<b style="width:90%"></b></p><p>Headers<b class="w" style="width:55%"></b></p></div>
 </div></div>
-          <div class="proj-body"><div class="proj-top"><h3>WebAudit</h3><span class="area">Security</span></div><p>Offline security and SEO audits, explained by a local LLM.</p><span class="stack">Python · Ollama</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>WebAudit</h3><span class="area-tag">Security</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
         <a class="proj" href="projects/office-network.html" data-area="sec">
           <div class="glimpse" aria-hidden="true"><div class="g g-net"><svg viewBox="0 0 280 130" aria-hidden="true">
@@ -107,7 +101,7 @@
   <rect x="200" y="48" width="28" height="24" rx="4" fill="#fff" stroke="#dfe4eb"/><text x="205" y="64">SW</text>
   <rect x="252" y="16" width="22" height="24" rx="3" fill="#fff" stroke="#dfe4eb"/><rect x="252" y="80" width="22" height="24" rx="3" fill="#fff" stroke="#dfe4eb"/>
   <text x="70" y="64">failover</text></g></svg></div></div>
-          <div class="proj-body"><div class="proj-top"><h3>Office network &amp; VPN</h3><span class="area">Security</span></div><p>Dual-ISP failover, firewall and VPN for two offices.</p><span class="stack">FortiGate · Cisco</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>Office network &amp; VPN</h3><span class="area-tag">Security</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
         <a class="proj" href="projects/docvault.html" data-area="tools">
           <div class="glimpse" aria-hidden="true"><div class="g g-list">
@@ -115,11 +109,11 @@
   <div class="g-li"><span class="ico"></span>Degree certificate<em class="pend">Pending</em></div>
   <div class="g-li"><span class="ico"></span>Address proof<em class="bad">Re-upload</em></div>
 </div></div>
-          <div class="proj-body"><div class="proj-top"><h3>DocVault</h3><span class="area">Products &amp; tools</span></div><p>Employee documents collected, verified and audit-logged.</p><span class="stack">Self-hosted · Workflow</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>DocVault</h3><span class="area-tag">Products &amp; tools</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
         <a class="proj" href="projects/visitor-pass.html" data-area="tools">
           <div class="glimpse" aria-hidden="true"><div class="g g-visit"><svg viewBox="0 0 21 21" width="96" height="96" fill="#0f1b2d" shape-rendering="crispEdges"><rect x="0" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="0" y="8" width="1" height="1"/><rect x="0" y="9" width="1" height="1"/><rect x="0" y="11" width="1" height="1"/><rect x="0" y="14" width="1" height="1"/><rect x="0" y="15" width="1" height="1"/><rect x="0" y="16" width="1" height="1"/><rect x="0" y="17" width="1" height="1"/><rect x="0" y="18" width="1" height="1"/><rect x="0" y="19" width="1" height="1"/><rect x="0" y="20" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="1" y="8" width="1" height="1"/><rect x="1" y="9" width="1" height="1"/><rect x="1" y="11" width="1" height="1"/><rect x="1" y="12" width="1" height="1"/><rect x="1" y="14" width="1" height="1"/><rect x="1" y="20" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="2" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="2" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="3" y="12" width="1" height="1"/><rect x="3" y="14" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="3" y="17" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="4" y="9" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="4" y="18" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="5" y="9" width="1" height="1"/><rect x="5" y="11" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="0" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="6" y="9" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="6" y="19" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="8" y="0" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="8" y="9" width="1" height="1"/><rect x="8" y="11" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="9" y="4" width="1" height="1"/><rect x="9" y="7" width="1" height="1"/><rect x="9" y="9" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="9" y="15" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="9" y="18" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="9" y="20" width="1" height="1"/><rect x="10" y="0" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="10" y="13" width="1" height="1"/><rect x="10" y="14" width="1" height="1"/><rect x="10" y="17" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="11" y="5" width="1" height="1"/><rect x="11" y="12" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="11" y="18" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="12" y="0" width="1" height="1"/><rect x="12" y="1" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="12" y="7" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="12" y="9" width="1" height="1"/><rect x="12" y="10" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="12" y="15" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="12" y="17" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="13" y="9" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="13" y="11" width="1" height="1"/><rect x="13" y="12" width="1" height="1"/><rect x="13" y="14" width="1" height="1"/><rect x="13" y="15" width="1" height="1"/><rect x="13" y="18" width="1" height="1"/><rect x="13" y="20" width="1" height="1"/><rect x="14" y="0" width="1" height="1"/><rect x="14" y="1" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="14" y="14" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="14" y="19" width="1" height="1"/><rect x="15" y="0" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="15" y="13" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="15" y="16" width="1" height="1"/><rect x="15" y="17" width="1" height="1"/><rect x="15" y="18" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="16" y="0" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="16" y="13" width="1" height="1"/><rect x="16" y="14" width="1" height="1"/><rect x="16" y="15" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="0" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="17" y="4" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="17" y="8" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="17" y="19" width="1" height="1"/><rect x="18" y="0" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="18" y="9" width="1" height="1"/><rect x="18" y="10" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="18" y="14" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="19" y="0" width="1" height="1"/><rect x="19" y="6" width="1" height="1"/><rect x="19" y="9" width="1" height="1"/><rect x="19" y="11" width="1" height="1"/><rect x="19" y="12" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="19" y="20" width="1" height="1"/><rect x="20" y="0" width="1" height="1"/><rect x="20" y="1" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="20" y="9" width="1" height="1"/><rect x="20" y="10" width="1" height="1"/><rect x="20" y="12" width="1" height="1"/><rect x="20" y="13" width="1" height="1"/><rect x="20" y="14" width="1" height="1"/><rect x="20" y="16" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="20" y="20" width="1" height="1"/></svg><div><p class="g-name">A. Sharma</p><p class="g-sub">Meeting · Floor 3</p><span class="ok">Checked in 09:42</span></div></div></div>
-          <div class="proj-body"><div class="proj-top"><h3>Visitor Pass System</h3><span class="area">Products &amp; tools</span></div><p>QR self-registration and gate check-in.</p><span class="stack">Apps Script</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>Visitor Pass System</h3><span class="area-tag">Products &amp; tools</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
         <a class="proj" href="projects/employee-management.html" data-area="tools">
           <div class="glimpse" aria-hidden="true"><div class="g g-list">
@@ -127,20 +121,20 @@
   <div class="g-li"><span class="av">SD</span>S. Das<small>Officer</small><em class="ok">Active</em></div>
   <div class="g-li"><span class="av">PM</span>P. Mitra<small>Assistant</small><em class="pend">On leave</em></div>
 </div></div>
-          <div class="proj-body"><div class="proj-top"><h3>Employee management system</h3><span class="area">Products &amp; tools</span></div><p>Staff records for a government department.</p><span class="stack">Apps Script · Sheets</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>Employee management system</h3><span class="area-tag">Products &amp; tools</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
         <a class="proj" href="projects/general-services-hub.html" data-area="tools">
           <div class="glimpse" aria-hidden="true"><div class="g g-board">
   <div><i>New</i><b></b><b></b></div><div><i>In progress</i><b class="a"></b><b></b><b></b></div><div><i>Done</i><b class="d"></b></div>
 </div></div>
-          <div class="proj-body"><div class="proj-top"><h3>General Services Hub</h3><span class="area">Products &amp; tools</span></div><p>Service requests from submission to sign-off.</p><span class="stack">Oracle APEX</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>General Services Hub</h3><span class="area-tag">Products &amp; tools</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
         <a class="proj" href="projects/plane-teams-bot.html" data-area="ai">
           <div class="glimpse" aria-hidden="true"><div class="g g-chat">
   <div class="bot">AI</div>
   <div class="bubble"><p class="g-name">Daily digest</p><p>12 tasks moved · <strong>3 at risk</strong></p><p class="g-sub">Due Fri: vendor review</p></div>
 </div></div>
-          <div class="proj-body"><div class="proj-top"><h3>Plane → Teams AI bot</h3><span class="area">Infra &amp; AI</span></div><p>Project updates and risk alerts posted to Teams.</p><span class="stack">vLLM · Teams</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>Plane → Teams AI bot</h3><span class="area-tag">Infra &amp; AI</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
         <a class="proj" href="projects/on-prem-ai-stack.html" data-area="ai">
           <div class="glimpse" aria-hidden="true"><div class="g g-term">
@@ -149,8 +143,44 @@
   <div class="gpu"><span>GPU</span><b><i style="width:68%"></i></b><span>68%</span></div>
   <div class="gpu"><span>MEM</span><b><i style="width:54%"></i></b><span>54%</span></div>
 </div></div>
-          <div class="proj-body"><div class="proj-top"><h3>On-premises AI stack</h3><span class="area">Infra &amp; AI</span></div><p>A shared, private LLM for the whole team.</p><span class="stack">vLLM · Open WebUI</span></div>
+          <div class="proj-body"><div class="proj-top"><h3>On-premises AI stack</h3><span class="area-tag">Infra &amp; AI</span><span class="go" aria-hidden="true">→</span></div></div>
         </a>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="sec-head"><h2>What I do</h2><span class="sec-note">Click an area to filter my work</span></div>
+    <div class="card what2">
+      <figure class="donut">
+        <svg viewBox="0 0 42 42" role="img" aria-label="11 projects by area. GRC and audit: 2, Security: 3, Products and tools: 4, Infra and AI: 2."><circle r="15.915" cx="21" cy="21" fill="none" stroke="#1f4fc4" stroke-width="5" stroke-dasharray="17.38 82.62" stroke-dashoffset="25.00"/><circle r="15.915" cx="21" cy="21" fill="none" stroke="#0f1b2d" stroke-width="5" stroke-dasharray="26.47 73.53" stroke-dashoffset="6.82"/><circle r="15.915" cx="21" cy="21" fill="none" stroke="#6f93ea" stroke-width="5" stroke-dasharray="35.56 64.44" stroke-dashoffset="-20.45"/><circle r="15.915" cx="21" cy="21" fill="none" stroke="#a9bff2" stroke-width="5" stroke-dasharray="17.38 82.62" stroke-dashoffset="-56.82"/></svg>
+        <figcaption><b>11</b><span>projects</span></figcaption>
+      </figure>
+      <div class="area-rows">
+        <button class="area-row" type="button" data-go="grc">
+          <span class="area-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+          <span class="area-txt"><b>GRC &amp; audit</b><small>SoD, ITGC, ITAC, access reviews</small></span>
+          <span class="area-bar" aria-hidden="true"><i style="width:50%;background:#1f4fc4"></i></span>
+          <span class="area-n"><i class="sw" style="background:#1f4fc4"></i>2</span>
+        </button>
+        <button class="area-row" type="button" data-go="sec">
+          <span class="area-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+          <span class="area-txt"><b>Security</b><small>Privileged access, VAPT, network</small></span>
+          <span class="area-bar" aria-hidden="true"><i style="width:75%;background:#0f1b2d"></i></span>
+          <span class="area-n"><i class="sw" style="background:#0f1b2d"></i>3</span>
+        </button>
+        <button class="area-row" type="button" data-go="tools">
+          <span class="area-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span>
+          <span class="area-txt"><b>Products &amp; tools</b><small>Portals and apps for HR and ops</small></span>
+          <span class="area-bar" aria-hidden="true"><i style="width:100%;background:#6f93ea"></i></span>
+          <span class="area-n"><i class="sw" style="background:#6f93ea"></i>4</span>
+        </button>
+        <button class="area-row" type="button" data-go="ai">
+          <span class="area-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></span>
+          <span class="area-txt"><b>Infra &amp; AI</b><small>Self-hosted LLMs and automation</small></span>
+          <span class="area-bar" aria-hidden="true"><i style="width:50%;background:#a9bff2"></i></span>
+          <span class="area-n"><i class="sw" style="background:#a9bff2"></i>2</span>
+        </button>
+      </div>
     </div>
   </section>
 
@@ -179,104 +209,44 @@
     </div>
   </section>
 
-  <section id="what">
-    <div class="sec-head"><h2>What I do</h2></div>
-    <div class="pillars">
-      <div class="card pillar">
-        <span class="label">01 · GRC &amp; audit</span>
-        <h3>Controls that hold up</h3>
-        <p>SoD (Can-Do and Did-Do), ITGC, ITAC, access reviews and ICFR across SAP, Oracle Fusion, D365 and Salesforce.</p>
-      </div>
-      <div class="card pillar">
-        <span class="label">02 · Security engineering</span>
-        <h3>Access and exposure</h3>
-        <p>Privileged access, VAPT tooling, firewalls, VPN and certificate management across company infrastructure.</p>
-      </div>
-      <div class="card pillar">
-        <span class="label">03 · Products &amp; tools</span>
-        <h3>From requirement to release</h3>
-        <p>Platform requirements and architecture, plus web apps that replace email and spreadsheets for HR, operations and admin teams.</p>
-      </div>
-      <div class="card pillar">
-        <span class="label">04 · Infrastructure &amp; AI</span>
-        <h3>Run it yourself</h3>
-        <p>Docker, VMware, Azure and AWS, and self-hosted LLMs on a DGX Spark that keep company data in-house.</p>
-      </div>
+  <section id="career">
+    <div class="sec-head"><h2>How my scope has grown</h2><a class="sec-link" href="experience.html">Full experience →</a></div>
+    <div class="card career">
+      <ul class="c-legend" aria-label="Legend">
+        <li><i class="blk eng"></i>Engineering</li><li><i class="blk infra"></i>Infra &amp; AI</li><li><i class="blk grc"></i>GRC</li><li><i class="blk lead"></i>Leadership</li>
+      </ul>
+      <ol class="c-chart">
+        <li class="c-col">
+          <div class="c-stack"><span class="blk eng">Engineering</span></div>
+          <div class="c-meta"><span class="c-year">2022</span><span class="c-role">B.Tech, Electrical Engineering</span></div>
+        </li>
+        <li class="c-col">
+          <div class="c-stack"><span class="blk eng">Software</span><span class="blk infra">Infra &amp; cloud</span></div>
+          <div class="c-meta"><span class="c-year">2023</span><span class="c-role">Software Development Engineer I</span></div>
+        </li>
+        <li class="c-col">
+          <div class="c-stack"><span class="blk eng">Software</span><span class="blk infra">Infra &amp; cloud</span><span class="blk grc">GRC delivery</span><span class="blk grc">Client audits</span></div>
+          <div class="c-meta"><span class="c-year">2025</span><span class="c-role">Software Development Engineer II</span></div>
+        </li>
+        <li class="c-col now">
+          <div class="c-stack"><span class="blk eng">Software</span><span class="blk infra">Infra &amp; cloud</span><span class="blk grc">GRC delivery</span><span class="blk grc">Client audits</span><span class="blk infra">Self-hosted AI</span><span class="blk lead">Product</span><span class="blk lead">Team lead</span></div>
+          <div class="c-meta"><span class="c-year">2026</span><span class="c-role">Assistant Manager</span></div>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <section id="experience">
-    <div class="sec-head"><h2>Experience</h2><span class="sec-note">TRPGLOBAL · Tech Risk Partners</span></div>
-    <div class="jobs">
-      <article class="card job">
-        <div class="job-main">
-          <h3>Assistant Manager</h3>
-          <div class="org">TRPGLOBAL · UAE</div>
-          <ul>
-            <li>I lead GRC engagements (SoD, ITGC, ITAC, UAR) across SAP S/4HANA, Oracle Fusion, Dynamics 365 F&amp;O and Salesforce for clients in Oil &amp; Gas, Financial Services, Real Estate and Rail.</li>
-            <li>I write product requirements for GRC software and turn reviewer feedback into developer-ready specs.</li>
-            <li>I design on-premises deployments and self-hosted AI set-ups for enterprise clients.</li>
-            <li>I run internal infrastructure, including the office network, VPN, servers and a shared DGX Spark for on-premises LLMs.</li>
-            <li>I build internal tools for HR, operations and project teams.</li>
-          </ul>
-        </div>
-        <span class="when now">Jan 2026 — Present</span>
-      </article>
-      <article class="card job">
-        <div class="job-main">
-          <h3>Software Development Engineer II · GRC Implementation</h3>
-          <div class="org">TRPGLOBAL</div>
-          <ul>
-            <li>I led client kick-offs, solution deployments and go-lives, and ran on-site access control audits on my own.</li>
-            <li>I oversaw the offshore team and represented the company at an audit conference.</li>
-            <li>I gave technical sales support to GCC Oil &amp; Gas clients and rebuilt and QA'd SAP S/4HANA SoD rulesets.</li>
-          </ul>
-        </div>
-        <span class="when">Jan 2025 — Dec 2025</span>
-      </article>
-      <article class="card job">
-        <div class="job-main">
-          <h3>Software Development Engineer I</h3>
-          <div class="org">TRPGLOBAL</div>
-          <ul>
-            <li>I built a data transfer utility from SAP Hybris to IAM tools, an SSAS OLAP model for audit dashboards, and NestJS microservices.</li>
-            <li>I ran AWS with a focus on cost, then moved workloads to on-premises servers to cut cloud spend.</li>
-            <li>I administered VMware vSphere and handled FortiGate firewall and SSL-VPN.</li>
-          </ul>
-        </div>
-        <span class="when">Mar 2023 — Dec 2024</span>
-      </article>
+  <section id="where">
+    <div class="sec-head"><h2>Where I work</h2></div>
+    <div class="where2">
+      <div class="card w-card"><span class="label">ERP platforms</span><ul class="tiles"><li class="tile"><span class="mono-badge">SAP</span><span>S/4HANA · GRC</span></li><li class="tile"><span class="mono-badge">ORA</span><span>Oracle Fusion</span></li><li class="tile"><span class="mono-badge">D365</span><span>Dynamics 365 F&amp;O</span></li><li class="tile"><span class="mono-badge">SFDC</span><span>Salesforce</span></li></ul></div>
+      <div class="card w-card"><span class="label">Client sectors</span><ul class="tiles"><li class="tile"><svg class="ic tile-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5"/></svg><span>Oil &amp; Gas</span></li><li class="tile"><svg class="ic tile-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 20h18"/></svg><span>Financial Services</span></li><li class="tile"><svg class="ic tile-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg><span>Real Estate</span></li><li class="tile"><svg class="ic tile-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="13" rx="3"/><path d="M6 10h12M9 13h.01M15 13h.01M8 20l2-4M16 20l-2-4"/></svg><span>Rail</span></li></ul></div>
     </div>
   </section>
 
-  <section id="skills">
-    <div class="sec-head"><h2>Toolkit</h2></div>
-    <div class="skills">
-      <div class="card skill"><span class="label">GRC &amp; audit</span><div class="chips"><span class="chip">SoD</span><span class="chip">ITGC</span><span class="chip">ITAC</span><span class="chip">UAR</span><span class="chip">ICFR</span><span class="chip">SOX testing</span><span class="chip">RCM</span></div></div>
-      <div class="card skill"><span class="label">Platforms</span><div class="chips"><span class="chip">SAP S/4HANA</span><span class="chip">SAP GRC AC</span><span class="chip">SuccessFactors</span><span class="chip">Oracle Fusion</span><span class="chip">D365 F&amp;O</span><span class="chip">Salesforce</span></div></div>
-      <div class="card skill"><span class="label">Engineering</span><div class="chips"><span class="chip">Node.js / NestJS</span><span class="chip">React</span><span class="chip">Oracle APEX</span><span class="chip">PL/SQL</span><span class="chip">Python</span><span class="chip">SQL Server</span><span class="chip">Apps Script</span><span class="chip">Power Automate</span></div></div>
-      <div class="card skill"><span class="label">Infra &amp; AI</span><div class="chips"><span class="chip">Docker</span><span class="chip">VMware</span><span class="chip">Azure</span><span class="chip">AWS</span><span class="chip">FortiGate</span><span class="chip">Nginx / Caddy</span><span class="chip">vLLM / Ollama</span><span class="chip">MCP</span></div></div>
-    </div>
-  </section>
-
-  <section id="background">
-    <div class="sec-head"><h2>Background</h2></div>
-    <div class="bg">
-      <div class="card">
-        <span class="label">Education</span>
-        <p>B.Tech, Electrical Engineering</p>
-        <p class="meta">Maulana Abul Kalam Azad University of Technology · Kolkata · 2022</p>
-      </div>
-      <div class="card">
-        <span class="label">Highlights</span>
-        <ul>
-          <li>Promoted to Assistant Manager in January 2026</li>
-          <li>Helped launch Clearrisk.ai for ISMS and internal audit management</li>
-          <li>Moved cloud workloads to on-premises servers, cutting AWS costs</li>
-          <li>Represented TRPGLOBAL at an audit conference</li>
-        </ul>
-      </div>
-    </div>
+  <section id="stack">
+    <div class="sec-head"><h2>My stack, layer by layer</h2></div>
+    <ol class="card layers"><li class="layer"><span class="layer-name">AI</span><span class="chips"><span class="chip">vLLM</span><span class="chip">Ollama</span><span class="chip">Open WebUI</span><span class="chip">MCP</span></span></li><li class="layer"><span class="layer-name">Apps</span><span class="chips"><span class="chip">React</span><span class="chip">Oracle APEX</span><span class="chip">NestJS</span><span class="chip">Apps Script</span><span class="chip">Power Automate</span></span></li><li class="layer"><span class="layer-name">Data</span><span class="chips"><span class="chip">SQL Server</span><span class="chip">SSAS</span><span class="chip">PL/SQL</span><span class="chip">Python</span></span></li><li class="layer"><span class="layer-name">Infra</span><span class="chips"><span class="chip">Docker</span><span class="chip">VMware</span><span class="chip">Azure</span><span class="chip">AWS</span><span class="chip">FortiGate</span><span class="chip">Nginx / Caddy</span></span></li><li class="layer"><span class="layer-name">ERP</span><span class="chips"><span class="chip">SAP S/4HANA</span><span class="chip">SAP GRC</span><span class="chip">Oracle Fusion</span><span class="chip">D365 F&amp;O</span><span class="chip">Salesforce</span><span class="chip">SuccessFactors</span></span></li></ol>
   </section>
 
   <section id="contact">
@@ -294,7 +264,7 @@
 </main>
 
 <footer>
-  <div class="wrap"><span>© 2026 Rohan Nath</span><span>UAE · Kolkata · <a href="tel:+971504853508">+971 50 485 3508</a></span></div>
+  <div class="wrap"><span>© 2026 Rohan Nath</span><span>UAE · Kolkata · <a href="tel:+971504853508">+971&nbsp;50&nbsp;485&nbsp;3508</a></span></div>
 </footer>
 <script src="assets/site.js"></script>
 </body>

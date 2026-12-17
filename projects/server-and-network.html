@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reconcile | Rohan Nath</title>
-<meta name="description" content="A workbench that matches orders, receipts and invoices so control testers don’t have to.">
-<meta property="og:title" content="Reconcile | Rohan Nath">
-<meta property="og:description" content="A workbench that matches orders, receipts and invoices so control testers don’t have to.">
+<title>Server and network design | Rohan Nath</title>
+<meta name="description" content="Designed and run the server and network estate for my current employer.">
+<meta property="og:title" content="Server and network design | Rohan Nath">
+<meta property="og:description" content="Designed and run the server and network estate for my current employer.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://rohannath1.github.io/projects/reconcile.html">
+<meta property="og:url" content="https://rohannath1.github.io/projects/server-and-network.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -34,30 +34,31 @@
 <main id="top">
   <header class="banner">
     <div class="container">
-      <p class="crumbs"><a href="../index.html#work">Work</a> / Reconcile</p>
-      <h1>Reconcile</h1>
-      <p class="lead">A workbench that matches orders, receipts and invoices so control testers don’t have to.</p>
+      <p class="crumbs"><a href="../index.html#work">Work</a> / Server and network design</p>
+      <h1>Server and network design</h1>
+      <p class="lead">Designed and run the server and network estate for my current employer.</p>
     </div>
   </header>
   <section class="sec sec--s" aria-label="Preview and facts">
     <div class="container">
       <figure class="showcase">
-        <div class="cut"><div class="glimpse" role="img" aria-label="Preview of Reconcile with sample data"><div class="g g-cols3">
-  <div class="g-doc"><i>PO</i><b></b><b></b><b class="s"></b></div>
-  <div class="g-doc"><i>Receipt</i><b></b><b></b><b class="s"></b></div>
-  <div class="g-doc"><i>Invoice</i><b></b><b class="bad"></b><b class="s"></b></div>
-  <div class="g-foot"><span class="ok">2 matched</span><span class="warn">1 qty mismatch</span></div>
-</div></div></div>
+        <div class="cut"><div class="glimpse" role="img" aria-label="Preview of Server and network design with sample data"><div class="g g-net"><svg viewBox="0 0 280 130" aria-hidden="true">
+  <g class="wire"><path d="M60 22 C100 22 100 55 128 60"/><path d="M60 98 C100 98 100 65 128 60" stroke-dasharray="4 4"/><path d="M172 60 H200"/><path d="M228 60 C240 60 240 28 252 28"/><path d="M228 60 C240 60 240 92 252 92"/></g>
+  <g><rect x="14" y="10" width="46" height="24" rx="4" class="box"/><text x="22" y="26">Line A</text><rect x="14" y="86" width="46" height="24" rx="4" class="box"/><text x="22" y="102">Line B</text>
+  <rect x="128" y="44" width="44" height="32" rx="4" class="box-on"/><text x="137" y="64" class="t-on">FW</text>
+  <rect x="200" y="48" width="28" height="24" rx="4" class="box"/><text x="205" y="64">SW</text>
+  <rect x="252" y="16" width="22" height="24" rx="3" class="box"/><rect x="252" y="80" width="22" height="24" rx="3" class="box"/>
+  <text x="70" y="64">failover</text></g></svg></div></div></div>
         <figcaption>Built preview with sample data</figcaption>
       </figure>
       <dl class="facts">
-        <div><dt>The problem</dt><dd>Testing purchase-to-pay controls means lining up documents by hand.</dd></div>
-        <div><dt>What it does</dt><dd><ul><li>Reads PDFs with OCR, right in the browser</li><li>Flags mismatches across documents in one grid</li><li>Ready-made tests for P2P, R2R and O2C</li></ul></dd></div>
-        <div><dt>Built with</dt><dd><p>React, Vite, pdf.js and Tesseract.js.</p><p class="small muted" style="margin-top: var(--space-md)">Area: GRC &amp; audit</p></dd></div>
+        <div><dt>The problem</dt><dd>A growing consultancy needed dependable servers, secure remote access and a network someone had documented.</dd></div>
+        <div><dt>What it does</dt><dd><ul><li>Redundant internet with automatic failover</li><li>Firewall and VPN access for remote staff</li><li>Patch management policy for every internal server</li></ul></dd></div>
+        <div><dt>Built with</dt><dd><p>Virtualisation, Linux and Docker.</p><p class="small muted" style="margin-top: var(--space-md)">Area: Security</p></dd></div>
       </dl>
       <nav class="pager" aria-label="More projects">
-        <a href="on-prem-ai-stack.html"><span>Previous project</span><b>On-premises AI stack</b></a>
-        <a class="next" href="sod-fraud-queries.html"><span>Next project</span><b>SoD fraud detection queries</b></a>
+        <a href="webaudit.html"><span>Previous project</span><b>WebAudit</b></a>
+        <a class="next" href="docvault.html"><span>Next project</span><b>DocVault</b></a>
       </nav>
     </div>
   </section>
@@ -78,7 +79,7 @@
   <div class="container">
     <div class="foot-cols">
       <div><a class="wordmark" href="../index.html">Rohan Nath</a><p class="small muted">Assistant Manager at TRPGLOBAL<br>UAE and Kolkata</p></div>
-      <div class="foot-work"><h2>Work</h2><ul><li><a href="../projects/reconcile.html">Reconcile</a></li><li><a href="../projects/sod-fraud-queries.html">SoD fraud detection queries</a></li><li><a href="../projects/privileged-access-portal.html">Privileged Access Portal</a></li><li><a href="../projects/webaudit.html">WebAudit</a></li><li><a href="../projects/office-network.html">Office network &amp; VPN</a></li><li><a href="../projects/docvault.html">DocVault</a></li><li><a href="../projects/visitor-pass.html">Visitor Pass System</a></li><li><a href="../projects/employee-management.html">Employee management system</a></li><li><a href="../projects/general-services-hub.html">General Services Hub</a></li><li><a href="../projects/plane-teams-bot.html">Plane → Teams AI bot</a></li><li><a href="../projects/on-prem-ai-stack.html">On-premises AI stack</a></li></ul></div>
+      <div class="foot-work"><h2>Work</h2><ul><li><a href="../projects/sod-fraud-queries.html">SoD fraud detection queries</a></li><li><a href="../projects/privileged-access-portal.html">Privileged Access Portal</a></li><li><a href="../projects/webaudit.html">WebAudit</a></li><li><a href="../projects/server-and-network.html">Server and network design</a></li><li><a href="../projects/docvault.html">DocVault</a></li><li><a href="../projects/visitor-pass.html">Visitor Pass System</a></li><li><a href="../projects/employee-management.html">Employee management system</a></li><li><a href="../projects/general-services-hub.html">General Services Hub</a></li><li><a href="../projects/plane-teams-bot.html">Plane → Teams AI bot</a></li><li><a href="../projects/on-prem-ai-stack.html">On-premises AI stack</a></li></ul></div>
       <div><h2>Elsewhere</h2><ul><li><a href="../experience.html">Experience</a></li><li><a href="https://www.linkedin.com/in/rohan-nath-grc/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/rohannath1" target="_blank" rel="noopener">GitHub</a></li><li><a href="mailto:rohan.nath@icloud.com">Email</a></li></ul></div>
     </div>
     <div class="legal"><span>© 2026 Rohan Nath</span><a href="tel:+971504853508">+971&nbsp;50&nbsp;485&nbsp;3508</a></div>

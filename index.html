@@ -53,19 +53,10 @@
   </header>
   <section id="work" class="sec sec--l">
     <div class="container">
-      <div class="head"><h2>Selected work</h2><p class="lead">Eleven projects across GRC, security, internal tools and self-hosted AI. Client names withheld.</p></div>
-      <div class="tray" role="group" aria-label="Filter projects by area"><button class="key filter" type="button" data-area="all" aria-pressed="true">All (11)</button><button class="key filter" type="button" data-area="grc" aria-pressed="false">GRC &amp; audit (2)</button><button class="key filter" type="button" data-area="sec" aria-pressed="false">Security (3)</button><button class="key filter" type="button" data-area="tools" aria-pressed="false">Products &amp; tools (4)</button><button class="key filter" type="button" data-area="ai" aria-pressed="false">Infra &amp; AI (2)</button></div>
+      <div class="head"><h2>Selected work</h2><p class="lead">Ten projects across GRC, security, internal tools and self-hosted AI. Client names withheld.</p></div>
+      <div class="tray" role="group" aria-label="Filter projects by area"><button class="key filter" type="button" data-area="all" aria-pressed="true">All (10)</button><button class="key filter" type="button" data-area="grc" aria-pressed="false">GRC &amp; audit (1)</button><button class="key filter" type="button" data-area="sec" aria-pressed="false">Security (3)</button><button class="key filter" type="button" data-area="tools" aria-pressed="false">Products &amp; tools (4)</button><button class="key filter" type="button" data-area="ai" aria-pressed="false">Infra &amp; AI (2)</button></div>
       <div class="work-body">
         <ul class="index">
-        <li><a class="proj" data-area="grc" href="projects/reconcile.html">
-          <div class="thumb" aria-hidden="true"><div class="glimpse"><div class="g g-cols3">
-  <div class="g-doc"><i>PO</i><b></b><b></b><b class="s"></b></div>
-  <div class="g-doc"><i>Receipt</i><b></b><b></b><b class="s"></b></div>
-  <div class="g-doc"><i>Invoice</i><b></b><b class="bad"></b><b class="s"></b></div>
-  <div class="g-foot"><span class="ok">2 matched</span><span class="warn">1 qty mismatch</span></div>
-</div></div></div>
-          <div class="proj-txt"><h3>Reconcile</h3><span class="built">React, Vite, pdf.js</span><span class="area-name">GRC &amp; audit</span></div>
-        </a></li>
         <li><a class="proj" data-area="grc" href="projects/sod-fraud-queries.html">
           <div class="thumb" aria-hidden="true"><div class="glimpse"><div class="g g-code">
   <p><em>SELECT</em> user, doc, amount</p>
@@ -79,9 +70,10 @@
           <div class="thumb" aria-hidden="true"><div class="glimpse"><div class="g g-list">
   <div class="g-li">prod-db-01<small>RDP</small><u>Connect</u></div>
   <div class="g-li">app-srv-02<small>SSH</small><u>Connect</u></div>
-  <div class="g-li">fw-mgmt<small>HTTPS</small><u class="lock">Request</u></div>
+  <div class="g-li"><span class="ico"></span>AI review: 1 of 12 sessions flagged<em class="warn">Review</em></div>
+  <div class="g-li"><small>sudo outside the change window, app-srv-02</small></div>
 </div></div></div>
-          <div class="proj-txt"><h3>Privileged Access Portal</h3><span class="built">Oracle APEX, PL/SQL, Apache Guacamole</span><span class="area-name">Security</span></div>
+          <div class="proj-txt"><h3>Privileged Access Portal</h3><span class="built">Apache Guacamole, AI analysis</span><span class="area-name">Security</span></div>
         </a></li>
         <li><a class="proj" data-area="sec" href="projects/webaudit.html">
           <div class="thumb" aria-hidden="true"><div class="glimpse"><div class="g g-score">
@@ -90,15 +82,15 @@
 </div></div></div>
           <div class="proj-txt"><h3>WebAudit</h3><span class="built">Python, Ollama, Windows</span><span class="area-name">Security</span></div>
         </a></li>
-        <li><a class="proj" data-area="sec" href="projects/office-network.html">
+        <li><a class="proj" data-area="sec" href="projects/server-and-network.html">
           <div class="thumb" aria-hidden="true"><div class="glimpse"><div class="g g-net"><svg viewBox="0 0 280 130" aria-hidden="true">
   <g class="wire"><path d="M60 22 C100 22 100 55 128 60"/><path d="M60 98 C100 98 100 65 128 60" stroke-dasharray="4 4"/><path d="M172 60 H200"/><path d="M228 60 C240 60 240 28 252 28"/><path d="M228 60 C240 60 240 92 252 92"/></g>
-  <g><rect x="14" y="10" width="46" height="24" rx="4" class="box"/><text x="22" y="26">ISP 1</text><rect x="14" y="86" width="46" height="24" rx="4" class="box"/><text x="22" y="102">ISP 2</text>
+  <g><rect x="14" y="10" width="46" height="24" rx="4" class="box"/><text x="22" y="26">Line A</text><rect x="14" y="86" width="46" height="24" rx="4" class="box"/><text x="22" y="102">Line B</text>
   <rect x="128" y="44" width="44" height="32" rx="4" class="box-on"/><text x="137" y="64" class="t-on">FW</text>
   <rect x="200" y="48" width="28" height="24" rx="4" class="box"/><text x="205" y="64">SW</text>
   <rect x="252" y="16" width="22" height="24" rx="3" class="box"/><rect x="252" y="80" width="22" height="24" rx="3" class="box"/>
   <text x="70" y="64">failover</text></g></svg></div></div></div>
-          <div class="proj-txt"><h3>Office network &amp; VPN</h3><span class="built">FortiGate, Cisco, draw.io</span><span class="area-name">Security</span></div>
+          <div class="proj-txt"><h3>Server and network design</h3><span class="built">Virtualisation, Linux, Docker</span><span class="area-name">Security</span></div>
         </a></li>
         <li><a class="proj" data-area="tools" href="projects/docvault.html">
           <div class="thumb" aria-hidden="true"><div class="glimpse"><div class="g g-list">
@@ -176,14 +168,14 @@
   </section>
   <section id="what" class="sec">
     <div class="container">
-      <div class="head"><h2>What I do</h2><p class="lead">11 projects by area. Pick a block to filter the work above.</p></div>
+      <div class="head"><h2>What I do</h2><p class="lead">10 projects by area. Pick a block to filter the work above.</p></div>
       <div class="share">
-        <button class="seg-b area-row seg-grc" type="button" data-go="grc" style="flex-grow: 2" aria-label="GRC & audit: 2 of 11 projects. Show them"><b>2</b><span>GRC &amp; audit</span></button>
-        <button class="seg-b area-row seg-sec" type="button" data-go="sec" style="flex-grow: 3" aria-label="Security: 3 of 11 projects. Show them"><b>3</b><span>Security</span></button>
-        <button class="seg-b area-row seg-tools" type="button" data-go="tools" style="flex-grow: 4" aria-label="Products & tools: 4 of 11 projects. Show them"><b>4</b><span>Products &amp; tools</span></button>
-        <button class="seg-b area-row seg-ai" type="button" data-go="ai" style="flex-grow: 2" aria-label="Infra & AI: 2 of 11 projects. Show them"><b>2</b><span>Infra &amp; AI</span></button>
+        <button class="seg-b area-row seg-grc" type="button" data-go="grc" style="flex-grow: 1" aria-label="GRC & audit: 1 of 10 projects. Show them"><b>1</b><span>GRC &amp; audit</span></button>
+        <button class="seg-b area-row seg-sec" type="button" data-go="sec" style="flex-grow: 3" aria-label="Security: 3 of 10 projects. Show them"><b>3</b><span>Security</span></button>
+        <button class="seg-b area-row seg-tools" type="button" data-go="tools" style="flex-grow: 4" aria-label="Products & tools: 4 of 10 projects. Show them"><b>4</b><span>Products &amp; tools</span></button>
+        <button class="seg-b area-row seg-ai" type="button" data-go="ai" style="flex-grow: 2" aria-label="Infra & AI: 2 of 10 projects. Show them"><b>2</b><span>Infra &amp; AI</span></button>
       </div>
-      <ul class="share-legend" aria-hidden="true"><li style="flex-grow: 2"><small>SoD, ITGC, ITAC and access reviews</small></li><li style="flex-grow: 3"><small>Privileged access, VAPT and the network</small></li><li style="flex-grow: 4"><small>Portals and apps for HR and operations</small></li><li style="flex-grow: 2"><small>Self-hosted LLMs and automation</small></li></ul>
+      <ul class="share-legend" aria-hidden="true"><li style="flex-grow: 1"><small>SoD, ITGC, ITAC and access reviews</small></li><li style="flex-grow: 3"><small>Privileged access, VAPT and the network</small></li><li style="flex-grow: 4"><small>Portals and apps for HR and operations</small></li><li style="flex-grow: 2"><small>Self-hosted LLMs and automation</small></li></ul>
     </div>
   </section>
   <section id="career" class="sec sec--l">
@@ -205,7 +197,7 @@
         <div><dt>Years in GRC and tech</dt><dd>3+</dd></div>
         <div><dt>ERP platforms</dt><dd>4</dd></div>
         <div><dt>Client sectors</dt><dd>4</dd></div>
-        <div><dt>Projects on this site</dt><dd>11</dd></div>
+        <div><dt>Projects on this site</dt><dd>10</dd></div>
       </dl>
       <div class="tiles-wrap">
         <div><h3>ERP platforms</h3><ul class="tiles"><li class="tile"><span class="badge">SAP</span>SAP S/4HANA and GRC</li><li class="tile"><span class="badge">ORA</span>Oracle Fusion</li><li class="tile"><span class="badge">D365</span>Dynamics 365 F&amp;O</li><li class="tile"><span class="badge">SFDC</span>Salesforce</li></ul></div>
@@ -213,7 +205,7 @@
       </div>
       <div id="stack" class="layers-wrap">
         <h3>My stack, layer by layer</h3>
-        <ol class="layers"><li class="layer layer-ai"><b>AI</b><span class="tools">vLLM, Ollama, Open WebUI, MCP</span></li><li class="layer layer-apps"><b>Apps</b><span class="tools">React, Oracle APEX, NestJS, Apps Script, Power Automate</span></li><li class="layer layer-data"><b>Data</b><span class="tools">SQL Server, SSAS, Oracle PL/SQL, Python</span></li><li class="layer layer-infra"><b>Infra</b><span class="tools">Docker, VMware, Azure, AWS, FortiGate, Nginx and Caddy</span></li><li class="layer layer-erp"><b>ERP</b><span class="tools">SAP S/4HANA, SAP GRC, Oracle Fusion, D365 F&amp;O, Salesforce, SuccessFactors</span></li></ol>
+        <ol class="layers"><li class="layer layer-ai"><b>AI</b><span class="tools">vLLM, Ollama, Open WebUI, MCP</span></li><li class="layer layer-apps"><b>Apps</b><span class="tools">React, Oracle APEX, NestJS, Apps Script, Power Automate</span></li><li class="layer layer-data"><b>Data</b><span class="tools">SQL Server, SSAS, Oracle PL/SQL, Python</span></li><li class="layer layer-infra"><b>Infra</b><span class="tools">Docker, VMware, Azure, AWS, Nginx and Caddy, firewalls and VPN</span></li><li class="layer layer-erp"><b>ERP</b><span class="tools">SAP S/4HANA, SAP GRC, Oracle Fusion, D365 F&amp;O, Salesforce, SuccessFactors</span></li></ol>
       </div>
     </div>
   </section>
@@ -234,7 +226,7 @@
   <div class="container">
     <div class="foot-cols">
       <div><a class="wordmark" href="index.html">Rohan Nath</a><p class="small muted">Assistant Manager at TRPGLOBAL<br>UAE and Kolkata</p></div>
-      <div class="foot-work"><h2>Work</h2><ul><li><a href="projects/reconcile.html">Reconcile</a></li><li><a href="projects/sod-fraud-queries.html">SoD fraud detection queries</a></li><li><a href="projects/privileged-access-portal.html">Privileged Access Portal</a></li><li><a href="projects/webaudit.html">WebAudit</a></li><li><a href="projects/office-network.html">Office network &amp; VPN</a></li><li><a href="projects/docvault.html">DocVault</a></li><li><a href="projects/visitor-pass.html">Visitor Pass System</a></li><li><a href="projects/employee-management.html">Employee management system</a></li><li><a href="projects/general-services-hub.html">General Services Hub</a></li><li><a href="projects/plane-teams-bot.html">Plane → Teams AI bot</a></li><li><a href="projects/on-prem-ai-stack.html">On-premises AI stack</a></li></ul></div>
+      <div class="foot-work"><h2>Work</h2><ul><li><a href="projects/sod-fraud-queries.html">SoD fraud detection queries</a></li><li><a href="projects/privileged-access-portal.html">Privileged Access Portal</a></li><li><a href="projects/webaudit.html">WebAudit</a></li><li><a href="projects/server-and-network.html">Server and network design</a></li><li><a href="projects/docvault.html">DocVault</a></li><li><a href="projects/visitor-pass.html">Visitor Pass System</a></li><li><a href="projects/employee-management.html">Employee management system</a></li><li><a href="projects/general-services-hub.html">General Services Hub</a></li><li><a href="projects/plane-teams-bot.html">Plane → Teams AI bot</a></li><li><a href="projects/on-prem-ai-stack.html">On-premises AI stack</a></li></ul></div>
       <div><h2>Elsewhere</h2><ul><li><a href="experience.html">Experience</a></li><li><a href="https://www.linkedin.com/in/rohan-nath-grc/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/rohannath1" target="_blank" rel="noopener">GitHub</a></li><li><a href="mailto:rohan.nath@icloud.com">Email</a></li></ul></div>
     </div>
     <div class="legal"><span>© 2026 Rohan Nath</span><a href="tel:+971504853508">+971&nbsp;50&nbsp;485&nbsp;3508</a></div>

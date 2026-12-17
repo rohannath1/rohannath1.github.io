@@ -10,6 +10,7 @@
 /* Hallmark · finish-review: subagent · 8 findings · 6 resolved 1 partial (area counts echo the filter tabs) 1 unresolved (generic heads, owner copy) · gap: none */
 /* Hallmark · polish (unslop audit, by Damir Sokolovsky, CC BY 4.0) · one accent per chart, neutral key shadow, previews on the 4px grid, no tracking on the small wordmark, no full stop on caption fragments */
 /* Hallmark · dropped https://www.linkedin.com/in/rohan-nath-3064b017a · the owner replaced it with /in/rohan-nath-grc/ */
+/* Hallmark · dropped projects/reconcile.html, projects/office-network.html · the owner removed Reconcile and replaced the office network page with a general server and network page */
 /* Hallmark · waive 8 · redesign keeps the content order (work, AI, scope, where, contact) · the composition of every section is new */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -86,11 +87,11 @@ html:not(.js) .field-toggle { display: none; }
 /* ---------- work index: a mark by each entry ---------- */
 .index { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap-columns); border-top: var(--rule-hair) solid var(--color-rule-2); }
 .index li { border-bottom: var(--rule-hair) solid var(--color-rule); }
-.index li:first-child { grid-column: 1 / -1; }
-.index li:first-child .proj { grid-template-columns: 320px minmax(0, 1fr); min-height: 232px; }
-.index li:first-child .thumb { width: 320px; height: 196px; }
-.index li:first-child .thumb .glimpse { zoom: 0.8; }
-.index li:first-child .proj h3 { font-size: var(--text-section); }
+.index.odd li:first-child { grid-column: 1 / -1; }
+.index.odd li:first-child .proj { grid-template-columns: 320px minmax(0, 1fr); min-height: 232px; }
+.index.odd li:first-child .thumb { width: 320px; height: 196px; }
+.index.odd li:first-child .thumb .glimpse { zoom: 0.8; }
+.index.odd li:first-child .proj h3 { font-size: var(--text-section); }
 .proj { display: grid; grid-template-columns: 176px minmax(0, 1fr); align-items: center; column-gap: var(--space-lg); min-height: 136px; padding: var(--space-md) var(--space-sm); text-decoration: none; color: var(--color-ink); transition: background-color var(--dur-micro) var(--ease-out); }
 .thumb { width: 176px; height: 108px; overflow: hidden; border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-input); background: var(--color-paper-2); }
 .thumb .glimpse { width: 400px; height: 248px; zoom: 0.44; align-items: center; }
@@ -337,9 +338,9 @@ html:not(.js) .field-toggle { display: none; }
   .proj { grid-template-columns: 112px minmax(0, 1fr); column-gap: var(--space-md); min-height: 104px; }
   .thumb { width: 112px; height: 72px; }
   .thumb .glimpse, .index li:first-child .thumb .glimpse { zoom: 0.28; }
-  .index li:first-child .proj { grid-template-columns: 112px minmax(0, 1fr); min-height: 104px; }
-  .index li:first-child .thumb { width: 112px; height: 72px; }
-  .index li:first-child .proj h3 { font-size: var(--text-title); }
+  .index.odd li:first-child .proj { grid-template-columns: 112px minmax(0, 1fr); min-height: 104px; }
+  .index.odd li:first-child .thumb { width: 112px; height: 72px; }
+  .index.odd li:first-child .proj h3 { font-size: var(--text-title); }
   .share { flex-direction: column; min-height: 0; }
   .seg-b { flex-basis: auto; flex-direction: row; align-items: baseline; gap: var(--space-md); padding: var(--space-md) var(--space-lg); }
   .share-legend { display: none; }
